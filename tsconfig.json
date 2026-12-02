@@ -3,6 +3,7 @@
     "module": "NodeNext",
     "target": "ESNext",
     "moduleResolution": "NodeNext",
+    "types": ["node"],
     "noImplicitAny": true,
     "removeComments": true,
     "preserveConstEnums": true,
